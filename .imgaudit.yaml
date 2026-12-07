@@ -1,0 +1,7 @@
+# Advisory container image audit: report findings without failing the build.
+fail-on: none
+
+# Flowise publishes these images from this repository, so their freshness is
+# owned by the release process rather than by the tag referenced in Compose.
+ignore-images:
+  - "flowiseai/flowise*"
